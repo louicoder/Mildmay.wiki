@@ -1,13 +1,15 @@
-Welcome to the Playground wiki!
+**Welcome to the Playground wiki!**
 
-This playground is a project that is a collection of the Web, Backend as well as the mobile application for an app that is to ease the finding of places of interest in Uganda. 
+This playground is a project that is a collect
+***
+ion of the Web, Backend as well as the mobile application for an app that is to ease the finding of places of interest in Uganda. 
 
 Many times people find it hard to find a place to tour in the country and yet we have so many tourist attractions. This platform allows users to easily find places to tour right in the applications. 
 
 
-Some of the functionalities of the app will include
+**Some of the functionalities of the app will include**
 - Users can create accounts in the app
-- Users can signup with a variety of options [email/password, google, facebook, twitter, etc...]
+- Users can signup with a variety of options [ email/password, google, facebook, twitter, etc... ]
 - Users can see reviews from other people on places they want to visit.
 - Users can also list a place as a place to tour, [add description, why others should visit it, add photos of the place, charges to tour, other perks]
 - Users can favorite places they would like to visit later and come find them in one organized place

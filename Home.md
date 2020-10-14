@@ -14,5 +14,9 @@ Many times people find it hard to find a place to tour in the country and yet we
 - Users can share places of interest. 
 - Users can list a public place and act as guides for a public place..
 - Users can list themselves as local tour guides for a particular public place.
+- Provide tourists with places they can visit in Uganda. 
+- Services offered by a listed company should be listed for the public to see. [ still debating ].
+- we need a review system after an experience with a tour agency.
+- Local people can suggest places users can suggest nice places to visit. [ add images about, map pin from location particular place of interest ].
 
 [ More features coming soon... ]

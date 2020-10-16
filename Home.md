@@ -1,6 +1,6 @@
 **Welcome to the UG-Tour wiki!**
 
-This playground is a project that is a collection of the Web, Backend as well as the mobile application for an app that is to ease the finding of places of interest in Uganda. 
+This  project that is a collection of the Web, Backend as well as the mobile application for an app that is to ease the finding of places of interest in Uganda [to be named later]. 
 
 Many times people find it hard to find a place to tour in the country and yet we have so many tourist attractions. This platform allows users to easily find places to tour right in the applications. 
 

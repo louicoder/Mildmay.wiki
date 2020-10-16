@@ -18,5 +18,6 @@ Many times people find it hard to find a place to tour in the country and yet we
 - Services offered by a listed company should be listed for the public to see. [ still debating ].
 - we need a review system after an experience with a tour agency.
 - Local people can suggest places users can suggest nice places to visit. [ add images about, map pin from location particular place of interest ].
+- Share tour feature [ tourist can find other tourists interested in visiting a similar spot and can link up so they can go together].
 
 [ More features coming soon... ]

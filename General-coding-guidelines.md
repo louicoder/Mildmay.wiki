@@ -1,0 +1,1 @@
+This document page includes general guidelines to be followed while contributing to this project

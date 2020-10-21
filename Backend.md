@@ -93,3 +93,8 @@ cont foo = () => {
 // function body
 }
 ```
+
+## Important Vscode plugin you might need to ease your work in one environment.
+- [Vscode rest-client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client). This plugin replaces postman allowing you to make api requests right from vscode.
+- [Mongodb playground for vscode](https://code.visualstudio.com/docs/azure/mongodb). This plugin makes it easy for you to easily browse mongodb databases whether local or remote easily in a single file in a fly.
+- [Nodejs Extension pack](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight). This one contains most of the tools needed to quicken dev't in Nodejs. Like linting, syntax highlighting, intellisense etc..

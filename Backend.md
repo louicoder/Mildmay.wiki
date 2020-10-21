@@ -71,7 +71,7 @@ modules.exports = { ...Users.js functions, ...Comments.js };
 
 - Commenting will be based on the standard documentation [Found Here](https://jsdoc.app/). Both single line and Multi-line comments are accepted as long as they are descriptive.
 ```
-/* this is a multi
+/** this is a multi
 line comments */
 
 // this is a single line comment
